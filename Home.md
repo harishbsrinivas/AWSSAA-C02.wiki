@@ -7,6 +7,7 @@
 * [[Storage Gateway]]
 * [[Organizations]]
 * [[KMS]]
+* [[CLoudHSM]]
 
 
 ## Whitepapers
